@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Simple and Scientific Calculator dark-mode interface showcase">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C0E13" />
+      <stop offset="55%" stop-color="#090A0D" />
+      <stop offset="100%" stop-color="#0F131D" />
+    </linearGradient>
+    <radialGradient id="blue-glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="chassis-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171B24" />
+      <stop offset="100%" stop-color="#10131A" />
+    </linearGradient>
+    <linearGradient id="display-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0D12" />
+      <stop offset="100%" stop-color="#11151E" />
+    </linearGradient>
+    <linearGradient id="eq-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+    <filter id="card-shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Architectural dark backdrop -->
+  <rect width="1600" height="1000" fill="url(#bg-grad)" />
+  <rect width="1600" height="1000" fill="url(#grid)" />
+  <rect width="1600" height="1000" fill="url(#blue-glow)" />
+
+  <!-- Subtle left metadata annotations -->
+  <g font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif">
+    <rect x="110" y="132" width="168" height="32" rx="16" fill="#2563EB" fill-opacity="0.14" stroke="#60A5FA" stroke-opacity="0.35" />
+    <text x="194" y="153" text-anchor="middle" fill="#60A5FA" font-size="13" font-weight="600" letter-spacing="0.06em">PRECISION ENGINE</text>
+
+    <text x="110" y="232" fill="#F4F5F7" font-size="44" font-weight="700" letter-spacing="-0.02em">Calc</text>
+    <text x="110" y="274" fill="#9CA3AF" font-size="22" font-weight="500">Simple &amp; Scientific</text>
+
+    <line x1="110" y1="318" x2="430" y2="318" stroke="#232732" stroke-width="1" />
+
+    <!-- Feature specs -->
+    <g font-family="'JetBrains Mono', monospace" font-size="14">
+      <text x="110" y="366" fill="#60A5FA">01</text>
+      <text x="148" y="366" fill="#E5E7EB" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="16" font-weight="500">Expression Precedence Parser</text>
+
+      <text x="110" y="410" fill="#60A5FA">02</text>
+      <text x="148" y="410" fill="#E5E7EB" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="16" font-weight="500">DEG · RAD · GRAD Angle Modes</text>
+
+      <text x="110" y="454" fill="#60A5FA">03</text>
+      <text x="148" y="454" fill="#E5E7EB" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="16" font-weight="500">Lanczos Gamma &amp; IEEE-754 Cleanup</text>
+
+      <text x="110" y="498" fill="#60A5FA">04</text>
+      <text x="148" y="498" fill="#E5E7EB" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="16" font-weight="500">Memory Registers &amp; History Log</text>
+    </g>
+
+    <!-- Mini History Card -->
+    <rect x="110" y="556" width="350" height="290" rx="20" fill="#13161C" stroke="#232732" stroke-width="1.5" />
+    <text x="138" y="596" fill="#9CA3AF" font-size="13" font-weight="600" letter-spacing="0.06em">RECENT HISTORY</text>
+    <line x1="138" y1="614" x2="432" y2="614" stroke="#232732" stroke-width="1" />
+
+    <g font-family="'JetBrains Mono', monospace">
+      <text x="138" y="652" fill="#9CA3AF" font-size="14">sin(45°) + √16</text>
+      <text x="432" y="676" text-anchor="end" fill="#F4F5F7" font-size="18" font-weight="600">= 4.70710678</text>
+
+      <line x1="138" y1="698" x2="432" y2="698" stroke="#1F2430" stroke-width="1" />
+      <text x="138" y="732" fill="#9CA3AF" font-size="14">2π × log(1000)</text>
+      <text x="432" y="756" text-anchor="end" fill="#60A5FA" font-size="18" font-weight="600">= 18.8495559</text>
+
+      <line x1="138" y1="778" x2="432" y2="778" stroke="#1F2430" stroke-width="1" />
+      <text x="138" y="810" fill="#9CA3AF" font-size="14">Γ(5.5) / 2^3</text>
+      <text x="432" y="830" text-anchor="end" fill="#E5E7EB" font-size="16" font-weight="600">= 6.542848</text>
+    </g>
+  </g>
+
+  <!-- Main Scientific Calculator Chassis -->
+  <g filter="url(#card-shadow)">
+    <rect x="530" y="82" width="960" height="836" rx="28" fill="url(#chassis-grad)" stroke="#2A303E" stroke-width="2" />
+    <!-- Top specular highlight -->
+    <line x1="560" y1="83.5" x2="1460" y2="83.5" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5" />
+
+    <!-- Top Mode Switcher Bar -->
+    <rect x="572" y="120" width="290" height="48" rx="14" fill="#0B0D12" stroke="#232732" stroke-width="1.5" />
+    <rect x="716" y="125" width="140" height="38" rx="10" fill="#2563EB" />
+    <text x="644" y="150" text-anchor="middle" fill="#9CA3AF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="600">Standard</text>
+    <text x="786" y="150" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="600">Scientific</text>
+
+    <!-- Angle Mode Pills -->
+    <g font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">
+      <rect x="1196" y="124" width="64" height="38" rx="10" fill="#2563EB" fill-opacity="0.2" stroke="#60A5FA" stroke-opacity="0.6" />
+      <text x="1228" y="148" text-anchor="middle" fill="#60A5FA">DEG</text>
+
+      <rect x="1272" y="124" width="64" height="38" rx="10" fill="#13161C" stroke="#232732" />
+      <text x="1304" y="148" text-anchor="middle" fill="#6B7280">RAD</text>
+
+      <rect x="1348" y="124" width="64" height="38" rx="10" fill="#13161C" stroke="#232732" />
+      <text x="1380" y="148" text-anchor="middle" fill="#6B7280">GRAD</text>
+    </g>
+
+    <!-- Expression & Result Display -->
+    <rect x="572" y="192" width="876" height="170" rx="20" fill="url(#display-grad)" stroke="#232732" stroke-width="1.5" />
+    <text x="604" y="232" fill="#60A5FA" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600">MEM · 12.50</text>
+    <text x="1414" y="256" text-anchor="end" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="24">sin(45°) + √(16) × cos(0°)</text>
+    <text x="1414" y="330" text-anchor="end" fill="#F4F5F7" font-family="'JetBrains Mono', monospace" font-size="56" font-weight="600">4.70710678</text>
+
+    <!-- Scientific & Numeric Keypad Grid (7 columns x 5 rows) -->
+    <!-- Columns x: 572, 699, 826, 953, 1080, 1207, 1334 (width=114, gap=13) -->
+    <!-- Rows y: 392, 488, 584, 680, 776 (height=82, gap=14) -->
+    <g font-family="'JetBrains Mono', monospace" font-size="20" font-weight="500" text-anchor="middle">
+      <!-- Row 1 -->
+      <rect x="572" y="392" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="629" y="440" fill="#9CA3AF">sin</text>
+      <rect x="699" y="392" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="756" y="440" fill="#9CA3AF">cos</text>
+      <rect x="826" y="392" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="883" y="440" fill="#9CA3AF">tan</text>
+      <rect x="953" y="392" width="114" height="82" rx="14" fill="#1D2230" stroke="#2D3548" /><text x="1010" y="440" fill="#F87171" font-weight="600">AC</text>
+      <rect x="1080" y="392" width="114" height="82" rx="14" fill="#1D2230" stroke="#2D3548" /><text x="1137" y="440" fill="#E5E7EB">(</text>
+      <rect x="1207" y="392" width="114" height="82" rx="14" fill="#1D2230" stroke="#2D3548" /><text x="1264" y="440" fill="#E5E7EB">)</text>
+      <rect x="1334" y="392" width="114" height="82" rx="14" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.4" /><text x="1391" y="442" fill="#60A5FA" font-size="26">÷</text>
+
+      <!-- Row 2 -->
+      <rect x="572" y="488" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="629" y="536" fill="#9CA3AF">ln</text>
+      <rect x="699" y="488" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="756" y="536" fill="#9CA3AF">log</text>
+      <rect x="826" y="488" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="883" y="536" fill="#9CA3AF">xʸ</text>
+      <rect x="953" y="488" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1010" y="538" fill="#F4F5F7" font-size="24" font-weight="600">7</text>
+      <rect x="1080" y="488" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1137" y="538" fill="#F4F5F7" font-size="24" font-weight="600">8</text>
+      <rect x="1207" y="488" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1264" y="538" fill="#F4F5F7" font-size="24" font-weight="600">9</text>
+      <rect x="1334" y="488" width="114" height="82" rx="14" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.4" /><text x="1391" y="538" fill="#60A5FA" font-size="26">×</text>
+
+      <!-- Row 3 -->
+      <rect x="572" y="584" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="629" y="632" fill="#9CA3AF">√x</text>
+      <rect x="699" y="584" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="756" y="632" fill="#9CA3AF">∛x</text>
+      <rect x="826" y="584" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="883" y="632" fill="#9CA3AF">n!</text>
+      <rect x="953" y="584" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1010" y="634" fill="#F4F5F7" font-size="24" font-weight="600">4</text>
+      <rect x="1080" y="584" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1137" y="634" fill="#F4F5F7" font-size="24" font-weight="600">5</text>
+      <rect x="1207" y="584" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1264" y="634" fill="#F4F5F7" font-size="24" font-weight="600">6</text>
+      <rect x="1334" y="584" width="114" height="82" rx="14" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.4" /><text x="1391" y="634" fill="#60A5FA" font-size="26">−</text>
+
+      <!-- Row 4 -->
+      <rect x="572" y="680" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="629" y="728" fill="#9CA3AF">π</text>
+      <rect x="699" y="680" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="756" y="728" fill="#9CA3AF">e</text>
+      <rect x="826" y="680" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="883" y="728" fill="#9CA3AF">|x|</text>
+      <rect x="953" y="680" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1010" y="730" fill="#F4F5F7" font-size="24" font-weight="600">1</text>
+      <rect x="1080" y="680" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1137" y="730" fill="#F4F5F7" font-size="24" font-weight="600">2</text>
+      <rect x="1207" y="680" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1264" y="730" fill="#F4F5F7" font-size="24" font-weight="600">3</text>
+      <rect x="1334" y="680" width="114" height="82" rx="14" fill="#1E293B" stroke="#3B82F6" stroke-opacity="0.4" /><text x="1391" y="730" fill="#60A5FA" font-size="26">+</text>
+
+      <!-- Row 5 -->
+      <rect x="572" y="776" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="629" y="824" fill="#9CA3AF">mod</text>
+      <rect x="699" y="776" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="756" y="824" fill="#9CA3AF">exp</text>
+      <rect x="826" y="776" width="114" height="82" rx="14" fill="#151923" stroke="#232732" /><text x="883" y="824" fill="#9CA3AF">ANS</text>
+      <rect x="953" y="776" width="241" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1073" y="826" fill="#F4F5F7" font-size="24" font-weight="600">0</text>
+      <rect x="1207" y="776" width="114" height="82" rx="14" fill="#1A1F2B" stroke="#2A3142" /><text x="1264" y="826" fill="#F4F5F7" font-size="26" font-weight="600">.</text>
+      <rect x="1334" y="776" width="114" height="82" rx="14" fill="url(#eq-grad)" /><text x="1391" y="828" fill="#FFFFFF" font-size="28" font-weight="700">=</text>
+    </g>
+  </g>
+</svg>

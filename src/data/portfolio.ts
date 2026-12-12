@@ -85,6 +85,70 @@ export const CREDENTIAL_METRICS = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'universal-app-builder',
+    title: 'Universal App Builder',
+    category: 'AI & Machine Learning',
+    year: '2026',
+    role: 'Lead Full-Stack & AI Engineer',
+    badge: 'AI Studio',
+    summary:
+      'AI cloning and generation studio enabling users to clone live websites by URL or generate full interactive web apps with prompt engineering and instant sandboxed live previews.',
+    featured: true,
+    imagePath: '/src/assets/images/work_universal_app_builder.jpg',
+    imageAlt:
+      'Editorial studio monitor displaying the Universal App Builder dark-mode AI cloning and generation workspace with App Studio, Website Studio, and live preview',
+    aspectClass: 'aspect-[16/10]',
+    outcome: 'Dual App & Website AI studio with instant sandboxed live previews and CSP-hardened bundling',
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Prisma', 'PostgreSQL', 'Zod'],
+    uxBreakdown: {
+      problem:
+        'Going from a reference website or product concept to a runnable interactive prototype normally requires hours of manual scaffolding, styling, and bundler setup.',
+      interactionDecisions:
+        'Split the workflow into dedicated App Studio and Website Studio paths paired with prompt engineering controls, animated live preview transitions, an integrated AI chatbot, and light/dark mode parity.',
+      accessibilityAndCode:
+        'Enforced strict Zod input validation, CSP-safe sandboxed preview bundling, PostgreSQL persistence via Prisma, authentication gating, and automated Vitest verification.',
+    },
+    deliverables: [
+      'Dual App & Website AI generation studios',
+      'Live URL cloning & sandboxed preview engine',
+      'Auth, credits & PostgreSQL/Prisma backend',
+    ],
+    githubUrl: 'https://github.com/Arhamaley/Universal-app-builder',
+    liveUrl: 'https://universal-app-builder-teal.vercel.app',
+  },
+  {
+    id: 'scientific-calculator',
+    title: 'Simple & Scientific Calculator',
+    category: 'Web Engineering',
+    year: '2026',
+    role: 'Front-End Engineer & UI Designer',
+    badge: 'Custom Math Engine',
+    summary:
+      'Responsive dual-mode standard and scientific calculator powered by a zero-dependency expression parser with DEG/RAD/GRAD angle modes, memory registers, and calculation history.',
+    featured: true,
+    imagePath: '/src/assets/images/work_scientific_calculator.svg',
+    imageAlt:
+      'Dark-mode Simple and Scientific Calculator interface showing the Standard/Scientific mode switcher, DEG angle mode, monospaced expression display, and precision scientific keypad',
+    aspectClass: 'aspect-[16/10]',
+    outcome: 'Zero-dependency expression engine supporting implicit multiplication, Lanczos Gamma factorials, and IEEE-754 cleanup',
+    stack: ['JavaScript', 'HTML5', 'CSS3', 'Custom Math Parser', 'WCAG ARIA'],
+    uxBreakdown: {
+      problem:
+        'Browser calculators frequently rely on unsafe eval calls, suffer from IEEE-754 floating-point drift, or overwhelm standard arithmetic with cluttered scientific keypads.',
+      interactionDecisions:
+        'Crafted an animated Standard/Scientific mode switcher with clear tactile key hierarchy, monospaced expression previews, DEG/RAD/GRAD toggling, memory registers, and recallable history.',
+      accessibilityAndCode:
+        'Authored a pure-JS precedence parser with Lanczos Gamma non-integer factorials, full keyboard input support, semantic ARIA tablist controls, and zero external runtime dependencies.',
+    },
+    deliverables: [
+      'Custom precedence & scientific math engine',
+      'Animated Standard & Scientific dual-mode UI',
+      'Calculation history & memory register system',
+    ],
+    githubUrl: 'https://github.com/Arhamaley/Calculator-with-scientific-capabilities',
+    liveUrl: 'https://calculator-with-scientific-capabili.vercel.app',
+  },
+  {
     id: 'tracelens',
     title: 'Tracelens',
     category: 'Web Engineering',
